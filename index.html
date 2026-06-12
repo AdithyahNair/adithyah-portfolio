@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adithyah Nair — Software Engineer</title>
+    <meta
+      name="description"
+      content="Adithyah Nair — Software Engineer, AI Developer & MS CS @ NYU. Building scalable backend systems, AI pipelines and blockchain applications."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23070710'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' fill='%2364f4d2' text-anchor='middle'%3EAN%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Three.js canvas -->
+    <canvas id="webgl"></canvas>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+      <div class="loader__text">AN</div>
+      <div class="loader__bar"><span></span></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <a href="#hero" class="nav__logo">AN<span class="accent">.</span></a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="hero">
+        <p class="hero__eyebrow">Hi, my name is</p>
+        <h1 class="hero__title">
+          <span class="hero__line"><span>Adithyah</span></span>
+          <span class="hero__line hero__line--accent"><span>Nair.</span></span>
+        </h1>
+        <h2 class="hero__subtitle">
+          <span class="hero__line"><span>I build intelligent, scalable systems.</span></span>
+        </h2>
+        <p class="hero__desc">
+          Software Engineer &amp; AI Developer — MS Computer Science @
+          <strong>New York University</strong>. I work across AI pipelines,
+          cloud infrastructure, full-stack apps and blockchain.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--solid">View my work</a>
+          <a href="mailto:adithyah.nair@gmail.com" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <div class="hero__scroll">
+          <span></span>
+          scroll
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section about" id="about">
+        <h2 class="section__title" data-reveal>
+          <span class="section__num">01</span> About me
+        </h2>
+        <div class="about__grid">
+          <div class="about__text" data-reveal>
+            <p>
+              I'm a software engineer based in <strong>New York City</strong>,
+              currently pursuing my MS in Computer Science at
+              <strong>NYU</strong> (GPA 3.75, graduating May 2026). Before
+              that, I earned my B.Tech in CSE from SRM University AP, India.
+            </p>
+            <p>
+              At <strong>Block Convey</strong> I architected PRISM — an
+              event-driven AI governance platform on GCP that audits ML models
+              for bias, drift and compliance against the EU AI Act, NIST AI RMF
+              and ISO 42001. At <strong>NYU</strong> I build grading automation
+              and support cybersecurity SEED labs for 120+ students. Earlier, I
+              shipped a production iOS app solo in 6 weeks at
+              <strong>Jumping Minds</strong>.
+            </p>
+            <p>
+              I'm happiest at the intersection of <strong>AI engineering</strong>,
+              <strong>scalable backends</strong> and
+              <strong>security</strong> — and I like winning hackathons along
+              the way.
+            </p>
+          </div>
+          <div class="about__skills" data-reveal>
+            <h3>Technologies I work with</h3>
+            <ul class="skills">
+              <li>Python</li>
+              <li>C++</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>Swift</li>
+              <li>GCP</li>
+              <li>AWS</li>
+              <li>Terraform</li>
+              <li>React / Node.js</li>
+              <li>MongoDB</li>
+              <li>CI/CD</li>
+              <li>MCP</li>
+              <li>Claude Code</li>
+              <li>Solidity</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EXPERIENCE ============ -->
+      <section class="section" id="experience">
+        <h2 class="section__title" data-reveal>
+          <span class="section__num">02</span> Experience
+        </h2>
+        <div class="timeline">
+          <article class="timeline__item" data-reveal>
+            <div class="timeline__meta">
+              <span class="timeline__date">Jan 2025 — May 2025 · Jan 2026 — May 2026</span>
+              <span class="timeline__loc">Brooklyn, NY</span>
+            </div>
+            <div class="timeline__body">
+              <h3>Course Assistant + Grader <span class="accent">@ New York University</span></h3>
+              <ul>
+                <li>
+                  Engineered Python grading automation cutting manual assessment
+                  time by 95% across 500+ weekly submissions.
+                </li>
+                <li>
+                  Maintained the Interactive Classroom System at 99.7% uptime and
+                  QA'd an AI Virtual Tutor, improving accuracy by 40%.
+                </li>
+                <li>
+                  Led 15 hands-on cybersecurity SEED lab sessions — network
+                  security, cryptography, penetration testing — lifting student
+                  scores by 25%.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item" data-reveal>
+            <div class="timeline__meta">
+              <span class="timeline__date">May 2025 — Aug 2025</span>
+              <span class="timeline__loc">New York, NY</span>
+            </div>
+            <div class="timeline__body">
+              <h3>Software Engineer Intern <span class="accent">@ Block Convey</span></h3>
+              <ul>
+                <li>
+                  Architected &amp; deployed <strong>PRISM</strong> on GCP — a
+                  secure, auto-scaled, event-driven AI governance platform using
+                  Cloud Run, Cloud Functions and Terraform IaC.
+                </li>
+                <li>
+                  Built automated ML-testing pipelines: bias detection, drift
+                  analysis, explainability, benchmarking, and LLM guardrails
+                  against PII exposure, prompt injection and red-teaming.
+                </li>
+                <li>
+                  Implemented compliance checks against the EU AI Act, ISO 42001,
+                  NIST AI RMF, Colorado SB 21-169 and NYC Local Law 144.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline__item" data-reveal>
+            <div class="timeline__meta">
+              <span class="timeline__date">Jul 2022 — Aug 2022</span>
+              <span class="timeline__loc">Remote, India</span>
+            </div>
+            <div class="timeline__body">
+              <h3>Lead iOS Developer <span class="accent">@ Jumping Minds</span></h3>
+              <ul>
+                <li>
+                  Sole iOS developer — shipped a production app in 6 weeks with
+                  Swift/UIKit at 98% feature parity with Android.
+                </li>
+                <li>
+                  Built secure multi-factor verification (Core Data, Keychain,
+                  JWT) handling 10,000+ daily transactions at ~30ms response
+                  time.
+                </li>
+                <li>
+                  Crafted responsive UI/UX with custom animations — 4.7/5 in
+                  internal QA, 80% fewer UI bug reports.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section" id="projects">
+        <h2 class="section__title" data-reveal>
+          <span class="section__num">03</span> Things I've built
+        </h2>
+
+        <div class="projects">
+          <article class="project" data-reveal>
+            <div class="project__tag">Big Data · ML</div>
+            <h3 class="project__name">NFL Real-Time Analytics</h3>
+            <p class="project__desc">
+              Live analytics engine for NFL games — expected points, scoring
+              probabilities, play classification and QB-pressure risk at
+              sub-3-second latency. XGBoost models trained on ~310,000 plays
+              across 9 seasons hit 98%+ accuracy on scoring probability and
+              99.5% R² on expected points.
+            </p>
+            <ul class="project__stack">
+              <li>Python</li><li>AWS Kinesis</li><li>PySpark</li><li>XGBoost</li><li>FastAPI</li><li>React</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/gokulnpc/nfl-realtime-analytics" target="_blank" rel="noopener" aria-label="GitHub repo">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project" data-reveal>
+            <div class="project__tag">AI · Security</div>
+            <h3 class="project__name">CodeGuardian</h3>
+            <p class="project__desc">
+              AI-powered VS Code extension running local LLMs via LMStudio for
+              real-time vulnerability detection — SQL injection, XSS, path
+              traversal, API flaws — across 8+ languages at 92% accuracy, with
+              complete data privacy. Built for the On-Device AI Builders
+              Hackathon 2024.
+            </p>
+            <ul class="project__stack">
+              <li>TypeScript</li><li>Python</li><li>LMStudio</li><li>yi-coder-9b</li><li>VS Code API</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/AdithyahNair/CodeGuardianInfo" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://codeguardianlmstudio.netlify.app" target="_blank" rel="noopener">Live ↗</a>
+            </div>
+          </article>
+
+          <article class="project project--award" data-reveal>
+            <div class="project__tag">🏆 Winner · Avalanche x MBC Hackathon 2024</div>
+            <h3 class="project__name">MemeVerse</h3>
+            <p class="project__desc">
+              Meme-coin launchpad on a custom Avalanche L1 subnet: bonding-curve
+              tokenomics via a custom precompile, automated liquidity pools with
+              100% finality, cross-chain messaging through ICM, and a live
+              analytics dashboard that processed 1,000+ transactions in testing.
+            </p>
+            <ul class="project__stack">
+              <li>Solidity</li><li>Go</li><li>TypeScript</li><li>Avalanche L1</li><li>ICM</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/AdithyahNair/Avax-Hackathon" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://avax-hackathon.vercel.app" target="_blank" rel="noopener">Live ↗</a>
+            </div>
+          </article>
+
+          <article class="project project--award" data-reveal>
+            <div class="project__tag">🏆 Best Use of Crypto Market Data · QuickNode Hackathon</div>
+            <h3 class="project__name">NFTVerse</h3>
+            <p class="project__desc">
+              NFT marketplace pairing on-chain trading with live crypto market
+              intelligence — real-time prices via CoinAPI on QuickNode
+              infrastructure, MetaMask wallet connectivity, and market analytics
+              to inform every trade. Won a $1,000 prize.
+            </p>
+            <ul class="project__stack">
+              <li>TypeScript</li><li>React</li><li>Solidity</li><li>QuickNode</li><li>CoinAPI</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/AdithyahNair/Quicknode-Hackathon" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <article class="project" data-reveal>
+            <div class="project__tag">Blockchain · IoT</div>
+            <h3 class="project__name">AgriSecureHub</h3>
+            <p class="project__desc">
+              Blockchain-enabled provenance system for the agricultural supply
+              chain. Ricardian smart contracts on Ethereum document food
+              products end-to-end, with ESP8266 IoT sensors feeding real-time
+              condition data and a React dashboard for verification.
+            </p>
+            <ul class="project__stack">
+              <li>Solidity</li><li>Node.js</li><li>React</li><li>Firebase</li><li>ESP8266</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/AdithyahNair/AgriSecureHub" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ RESEARCH ============ -->
+      <section class="section" id="research">
+        <h2 class="section__title" data-reveal>
+          <span class="section__num">04</span> Research &amp; Patent
+        </h2>
+        <div class="research" data-reveal>
+          <div class="research__card">
+            <h3>COMSNETS Graduate Forum 2024</h3>
+            <p>Published &amp; presented — Bengaluru, India.</p>
+          </div>
+          <div class="research__card">
+            <h3>Indian Patent 202441045762&nbsp;A</h3>
+            <p>Published patent — Indian Patent Office.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <h2 class="section__title" data-reveal>
+          <span class="section__num">05</span> Get in touch
+        </h2>
+        <p class="contact__text" data-reveal>
+          I'm currently looking for <strong>full-time software engineering and
+          AI engineering roles</strong>. Whether you have an opportunity, a
+          question, or just want to say hi — my inbox is open.
+        </p>
+        <a href="mailto:adithyah.nair@gmail.com" class="btn btn--solid contact__btn" data-reveal>
+          Say hello
+        </a>
+        <div class="contact__socials" data-reveal>
+          <a href="https://www.github.com/adithyahnair" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/adithyahnair/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:adithyah.nair@gmail.com">Email</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed &amp; built by Adithyah Nair — New York, NY</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
